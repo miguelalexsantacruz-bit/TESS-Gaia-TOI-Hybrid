@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, trained checkpoints, or the TOI attribution catalog in your research, please cite this work."
+title: "TESS-Gaia-TOI-Hybrid: Ephemeris-Conditioned Sub-Pixel Attribution of Crowded TESS Planetary Candidates with Gaia DR4"
+version: "1.1.0"
+date-released: "2026-12-20"
+license: "MIT"
+repository-code: "https://github.com/miguelalexsantacruz-bit/TESS-Gaia-TOI-Hybrid"
+doi: "10.5281/zenodo.25446210"
+authors:
+  - family-names: "Santa Cruz Carrión"
+    given-names: "Miguel Alexander"
+    orcid: "https://orcid.org/0009-0002-6970-1211"
+    affiliation: "Universidad Nacional Mayor de San Marcos, Lima, Peru"
+    email: "miguel.santacruz1@unmsm.edu.pe"
+preferred-citation:
+  type: article
+  title: "Prioritizing Crowded TESS Planetary Candidates with Ephemeris-Conditioned Sub-Pixel Attribution and Gaia DR4 Variability"
+  authors:
+    - family-names: "Santa Cruz Carrión"
+      given-names: "Miguel Alexander"
+      orcid: "https://orcid.org/0009-0002-6970-1211"
+  year: 2026
+  journal: "The Astronomical Journal (submitted)"
+  doi: "10.5281/zenodo.25446210"

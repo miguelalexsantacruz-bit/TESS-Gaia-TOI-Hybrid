@@ -1,0 +1,11 @@
+02_cache_cutouts/
+*.npz
+*.fits
+*_pack.pt
+05_eval_catalog/*.parquet
+*.aux
+*.bbl
+*.blg
+*.log
+__pycache__/
+.ipynb_checkpoints/
